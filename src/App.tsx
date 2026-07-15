@@ -9,14 +9,14 @@ const PROJECTS = [
     title: 'Autonomous Health-Care Robot',
     excerpt:
       'Developed an autonomous healthcare telepresence robot designed to streamline remote patient management. Built on a dual-controller architecture (**Arduino Uno + ESP32**), the system integrates an **L298N-driven DC drivetrain** with an **ultrasonic and IR sensor array** for smart obstacle avoidance and navigation. Features a servo-stabilized **interactive telepresence interface** (onboard tablet) that allows physicians to conduct live, high-definition video consultations directly at the patient\'s bedside.',
-    stack: ['C++', 'PID Control', 'UART', 'FreeRTOS'],
+    stack: ['C++', 'Python', 'Arduino-UNO', 'ESP32'],
     date: 'Mar 2026',
     image: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=720&h=420&fit=crop&auto=format',
   },
   {
     id: 2,
-    tag: 'Freelance',
-    title: 'WhatsApp Automation Suite for SME Order Management',
+    tag: 'Entrepreneurship (Startup idea)',
+    title: 'Dual Wind Turbine',
     excerpt:
       'Multi-tenant automation layer via n8n and Twilio. Reduced manual response time by 87% across 14 active SME clients, processing 2,400+ daily messages without human intervention.',
     stack: ['n8n', 'Python', 'Twilio API', 'Webhooks', 'PostgreSQL'],
